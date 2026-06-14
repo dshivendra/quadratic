@@ -75,8 +75,8 @@
   },
   "dependencies": {
     "@ory/kratos-client": "^1.2.1",
-    "react-router-dom": "^6.28.1",
-    "vitest": "^3.0.7",
+    "react-router-dom": "^7.17.0",
+    "vitest": "^4.1.8",
     "zod": "^3.23.8"
   },
   "devDependencies": {
